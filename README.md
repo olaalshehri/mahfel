@@ -1,5 +1,14 @@
 # محفل | Mahfel
 
+<p align="center">
+  <img src="public/logo.png" alt="Mahfel Logo" width="180"/>
+</p>
+
+<h1 align="center">محفل | Mahfel</h1>
+
+<p align="center">
+  An Event and Conference Booking Platform
+</p>
 **An Event and Conference Booking Platform**
 
 محفل هو موقع إلكتروني يتيح للمستخدمين استكشاف الفعاليات والمؤتمرات، والاطلاع على تفاصيلها، وحجز التذاكر بسهولة من خلال واجهة عربية تدعم اتجاه الكتابة من اليمين إلى اليسار (RTL).
