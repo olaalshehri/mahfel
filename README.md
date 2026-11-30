@@ -1,16 +1,115 @@
-# React + Vite
+# محفل | Mahfel
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**An Event and Conference Booking Platform**
 
-Currently, two official plugins are available:
+محفل هو موقع إلكتروني يتيح للمستخدمين استكشاف الفعاليات والمؤتمرات، والاطلاع على تفاصيلها، وحجز التذاكر بسهولة من خلال واجهة عربية تدعم اتجاه الكتابة من اليمين إلى اليسار (RTL).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Mahfel is an event and conference platform that allows users to explore upcoming events, view event details, and book tickets through a user-friendly Arabic interface with RTL support.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📌 About the Project | عن المشروع
 
-## Expanding the ESLint configuration
+تم تطوير محفل بهدف تسهيل الوصول إلى الفعاليات والمؤتمرات، وتوفير تجربة حجز إلكترونية منظمة وسهلة الاستخدام.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The project was developed to make discovering and booking events and conferences easier, providing users with a smooth and organized booking experience.
+
+---
+
+## ✨ Features | المميزات
+
+- استعراض الفعاليات والمؤتمرات.
+- عرض تفاصيل كل فعالية أو مؤتمر.
+- إنشاء حساب وتسجيل الدخول.
+- حجز التذاكر وإتمام عملية الحجز.
+- تحديد عدد التذاكر وحساب السعر الإجمالي مع الضريبة.
+- عرض تأكيد الحجز ورمز QR.
+- إدارة حجوزات المستخدم من خلال صفحة حجوزاتي.
+- واجهة عربية تدعم RTL.
+
+### English
+
+- Browse events and conferences.
+- View detailed event information.
+- User registration and login.
+- Book tickets and complete the booking process.
+- Select ticket quantities and calculate the total price, including tax.
+- Display booking confirmation with a QR code.
+- View personal bookings.
+- Arabic RTL interface.
+
+---
+
+## 🛠️ Technologies Used | التقنيات المستخدمة
+
+| Technology | Purpose |
+|---|---|
+| React | Frontend development |
+| Vite | Development server and build tool |
+| React Router | Client-side routing |
+| Redux Toolkit | State management |
+| PHP | Backend development and API |
+| MySQL | Database |
+| CSS | Styling and responsive design |
+| Git & GitHub | Version control |
+
+---
+
+## 🚀 Getting Started | تشغيل المشروع
+
+### Prerequisites | المتطلبات
+
+- Node.js and npm
+- PHP
+- MySQL
+- XAMPP or another local PHP and MySQL environment
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/olaalshehri/mahfel.git
+```
+
+### 2. Frontend Setup
+
+Navigate to the frontend directory:
+
+```bash
+cd mahfel
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+### 3. Backend Setup
+
+Place the backend folder inside your XAMPP `htdocs` directory.
+
+Start Apache and MySQL, then configure the database connection.
+
+Run the PHP backend using your configured local environment.
+
+---
+
+## 🔗 Links | الروابط
+
+- **GitHub Repository:** [Mahfel](https://github.com/olaalshehri/mahfel)
+
+---
+
+## 👩‍💻 Developer | المطورة
+
+**Ola Al-Shehri**
+
+Junior Frontend Developer
+
+GitHub: [olaalshehri](https://github.com/olaalshehri)
