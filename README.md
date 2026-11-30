@@ -48,8 +48,10 @@ The project was developed to make discovering and booking events and conferences
 | Vite | Development server and build tool |
 | React Router | Client-side routing |
 | Redux Toolkit | State management |
-| PHP | Backend development and API |
-| MySQL | Database |
+| PHP | Backend development |
+| REST API | Communication between frontend and backend |
+| MySQL | Database management |
+| Postman | API testing |
 | CSS | Styling and responsive design |
 | Git & GitHub | Version control |
 
