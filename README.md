@@ -4,7 +4,7 @@
 
 **An Event and Conference Booking Platform**
 
-\<p align="right" dir="rtl"> محفل هو موقع إلكتروني يجمع الفعاليات والمؤتمرات في مكان واحد، ويتيح للمستخدمين استكشاف الفعاليات القادمة والبحث عنها وتصفيتها، والاطلاع على تفاصيلها وحجز التذاكر بسهولة من خلال واجهة عربية تدعم اتجاه الكتابة من اليمين إلى اليسار (RTL). \</p>
+محفل هو موقع إلكتروني يجمع الفعاليات والمؤتمرات في مكان واحد، ويتيح للمستخدمين استكشاف الفعاليات القادمة والبحث عنها وتصفيتها، والاطلاع على تفاصيلها وحجز التذاكر بسهولة من خلال واجهة عربية تدعم اتجاه الكتابة من اليمين إلى اليسار (RTL).
 
 Mahfel is an event and conference platform that brings events together in one place, allowing users to explore upcoming events, search and filter listings, view event details, and book tickets through a user-friendly Arabic interface with RTL support.
 
@@ -12,11 +12,11 @@ Mahfel is an event and conference platform that brings events together in one pl
 
 ## 📌 About the Project | عن المشروع
 
-\<p align="right" dir="rtl"> تم تطوير \<strong>محفل\</strong> بهدف تسهيل الوصول إلى الفعاليات والمؤتمرات وتوفير تجربة إلكترونية منظمة تبدأ من استكشاف الفعاليات والتعرّف على تفاصيلها، وصولًا إلى حجز التذاكر وإتمام عملية الحجز. \</p>
+تم تطوير **محفل** بهدف تسهيل الوصول إلى الفعاليات والمؤتمرات وتوفير تجربة إلكترونية منظمة تبدأ من استكشاف الفعاليات والتعرّف على تفاصيلها، وصولًا إلى حجز التذاكر وإتمام عملية الحجز.
 
-\<p align="right" dir="rtl"> تتيح المنصة للمستخدمين البحث عن الفعاليات وتصفيتها حسب التصنيف والمدينة والتاريخ، ومتابعة الوقت المتبقي على موعد الفعالية من خلال العد التنازلي. كما توفر إمكانية إنشاء الحسابات وتسجيل الدخول، وتحديد عدد التذاكر واحتساب السعر الإجمالي شاملًا الضريبة، مع إنشاء رمز QR لتأكيد الحجز وإمكانية استعراض الحجوزات السابقة من خلال صفحة حجوزاتي. \</p>
+تتيح المنصة للمستخدمين البحث عن الفعاليات وتصفيتها حسب التصنيف والمدينة والتاريخ، ومتابعة الوقت المتبقي على موعد الفعالية من خلال العد التنازلي. كما توفر إمكانية إنشاء الحسابات وتسجيل الدخول، وتحديد عدد التذاكر واحتساب السعر الإجمالي شاملًا الضريبة، مع إنشاء رمز QR لتأكيد الحجز وإمكانية استعراض الحجوزات السابقة من خلال صفحة حجوزاتي.
 
-Mahfel was developed to simplify event and conference discovery and provide an organized online booking experience, from exploring events and viewing their details to selecting tickets and completing reservations.
+**Mahfel** was developed to simplify event and conference discovery and provide an organized online booking experience, from exploring events and viewing their details to selecting tickets and completing reservations.
 
 The platform allows users to search and filter events by category, city, and date, track upcoming events through a countdown timer, register and log in, select ticket quantities, and calculate the total price including tax. It also generates QR codes for booking confirmation and allows users to view their previous bookings.
 
@@ -38,7 +38,16 @@ The platform allows users to search and filter events by category, city, and dat
 
 ## ✨ Features | المميزات
 
-\<ul dir="rtl" align="right">   \<li>استعراض الفعاليات والمؤتمرات.\</li>   \<li>البحث عن الفعاليات وتصفيتها حسب التصنيف والمدينة والتاريخ.\</li>   \<li>عرض تفاصيل كل فعالية أو مؤتمر.\</li>   \<li>عرض عد تنازلي للفعاليات القادمة.\</li>   \<li>إنشاء حساب وتسجيل الدخول.\</li>   \<li>حجز التذاكر وتحديد عدد المقاعد.\</li>   \<li>احتساب السعر الإجمالي للحجز شاملًا الضريبة.\</li>   \<li>إنشاء رمز QR لتأكيد الحجز.\</li>   \<li>استعراض حجوزات المستخدم من خلال صفحة حجوزاتي.\</li>   \<li>واجهة عربية تدعم اتجاه الكتابة من اليمين إلى اليسار (RTL).\</li> \</ul>
+- استعراض الفعاليات والمؤتمرات.
+- البحث عن الفعاليات وتصفيتها حسب التصنيف والمدينة والتاريخ.
+- عرض تفاصيل كل فعالية أو مؤتمر.
+- عرض عد تنازلي للفعاليات القادمة.
+- إنشاء حساب وتسجيل الدخول.
+- حجز التذاكر وتحديد عدد المقاعد.
+- احتساب السعر الإجمالي للحجز شاملًا الضريبة.
+- إنشاء رمز QR لتأكيد الحجز.
+- استعراض حجوزات المستخدم من خلال صفحة حجوزاتي.
+- واجهة عربية تدعم اتجاه الكتابة من اليمين إلى اليسار (RTL).
 
 ### English
 
@@ -111,7 +120,7 @@ npm run dev
 
 The backend runs locally using PHP and MySQL.
 
-\<p align="right" dir="rtl"> يعمل الباك إند محليًا باستخدام PHP وMySQL. \</p>
+يعمل الباك إند محليًا باستخدام PHP وMySQL.
 
 ---
 
