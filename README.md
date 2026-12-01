@@ -19,17 +19,29 @@ Mahfel is an event and conference platform that allows users to explore upcoming
 The project was developed to make discovering and booking events and conferences easier, providing users with a smooth and organized booking experience.
 
 ---
-📸 واجهة المشروع | Project Preview
+## 📸 واجهة المشروع | Project Preview
 
-الصفحة الرئيسية | Home Page
+### الصفحة الرئيسية | Home Page
 
-<img width="1877" height="822" alt="m5" src="https://github.com/user-attachments/assets/e0a145ed-a027-4265-b8a3-09f57439d727" />
-<img width="1907" height="606" alt="m4" src="https://github.com/user-attachments/assets/b1f3882b-1834-468d-8876-5476357d7ea8" />
-<img width="1880" height="912" alt="m3" src="https://github.com/user-attachments/assets/1529fe3b-c054-4a25-af5f-c97ba567438a" />
-<img width="1912" height="476" alt="m2" src="https://github.com/user-attachments/assets/58262cd0-e889-4c93-a3a4-ddd7a5d2cfa1" />
-<img width="1897" height="910" alt="m1" src="https://github.com/user-attachments/assets/19b5457d-e17d-4d64-a333-3865cb845e33" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/19b5457d-e17d-4d64-a333-3865cb845e33" alt="Mahfel Home Page - 1" width="100%" />
+</p>
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/58262cd0-e889-4c93-a3a4-ddd7a5d2cfa1" alt="Mahfel Home Page - 2" width="100%" />
+</p>
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1529fe3b-c054-4a25-af5f-c97ba567438a" alt="Mahfel Home Page - 3" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b1f3882b-1834-468d-8876-5476357d7ea8" alt="Mahfel Home Page - 4" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e0a145ed-a027-4265-b8a3-09f57439d727" alt="Mahfel Home Page - 5" width="100%" />
+</p>
 ## ✨ Features | المميزات
 
 - استعراض الفعاليات والمؤتمرات.
