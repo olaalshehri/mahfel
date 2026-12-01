@@ -4,19 +4,19 @@
 
 An Event and Conference Booking Platform
 
-محفل هو موقع إلكتروني يجمع الفعاليات والمؤتمرات في مكان واحد، ويتيح للمستخدمين استكشاف الفعاليات القادمة، والبحث عنها وتصفيتها، والاطلاع على تفاصيلها، وحجز التذاكر بسهولة من خلال واجهة عربية تدعم اتجاه الكتابة من اليمين إلى اليسار (RTL).
+محفل هو موقع إلكتروني يجمع الفعاليات والمؤتمرات في مكان واحد، ويتيح للمستخدمين استكشاف الفعاليات القادمة والبحث عنها وتصفيتها، والاطلاع على تفاصيلها وحجز التذاكر بسهولة من خلال واجهة عربية تدعم اتجاه الكتابة من اليمين إلى اليسار (RTL).
 
 Mahfel is an event and conference platform that brings events together in one place, allowing users to explore upcoming events, search and filter listings, view event details, and book tickets through a user-friendly Arabic interface with RTL support.
 
 📌 About the Project | عن المشروع
 
-تم تطوير محفل لتوفير تجربة إلكترونية متكاملة تساعد المستخدمين على اكتشاف الفعاليات والمؤتمرات والوصول إلى المعلومات المتعلقة بها بسهولة. تتيح المنصة استعراض الفعاليات، والبحث والتصفية حسب التصنيفات والمدن والتواريخ، مع إمكانية الاطلاع على تفاصيل كل فعالية ومتابعة الوقت المتبقي على موعدها من خلال العد التنازلي.
+تم تطوير محفل بهدف تسهيل الوصول إلى الفعاليات والمؤتمرات وتوفير تجربة إلكترونية منظمة تبدأ من استكشاف الفعاليات والتعرّف على تفاصيلها، وصولًا إلى حجز التذاكر وإتمام عملية الحجز.
 
-كما توفر المنصة إمكانية إنشاء الحسابات وتسجيل الدخول، وإتمام حجوزات التذاكر مع تحديد عدد المقاعد واحتساب السعر الإجمالي شاملًا الضريبة، بالإضافة إلى إنشاء رمز QR لتأكيد الحجز، وإمكانية الرجوع إلى الحجوزات السابقة من خلال صفحة حجوزاتي.
+تتيح المنصة للمستخدمين البحث عن الفعاليات وتصفيتها حسب التصنيف والمدينة والتاريخ، ومتابعة الوقت المتبقي على موعد الفعالية من خلال العد التنازلي. كما توفر إمكانية إنشاء الحسابات وتسجيل الدخول، وتحديد عدد التذاكر واحتساب السعر الإجمالي شاملًا الضريبة، مع إنشاء رمز QR لتأكيد الحجز وإمكانية استعراض الحجوزات السابقة من خلال صفحة حجوزاتي.
 
-Mahfel was developed to provide an integrated online experience for discovering events and conferences. The platform allows users to browse events, search and filter listings by category, city, and date, view event details, and track upcoming events through a countdown timer.
+Mahfel was developed to simplify event and conference discovery and provide an organized online booking experience, from exploring events and viewing their details to selecting tickets and completing reservations.
 
-It also supports user registration and login, ticket booking with seat selection and automatic total price calculation including tax, QR code generation for booking confirmation, and access to personal bookings.
+The platform allows users to search and filter events by category, city, and date, track upcoming events through a countdown timer, register and log in, select ticket quantities, and calculate the total price including tax. It also generates QR codes for booking confirmation and allows users to view their previous bookings.
 
 📸 واجهة المشروع | Project Preview
 
@@ -36,7 +36,7 @@ It also supports user registration and login, ticket booking with seat selection
 
 استعراض الفعاليات والمؤتمرات.
 
-البحث عن الفعاليات وتصفية النتائج حسب التصنيف والمدينة والتاريخ.
+البحث عن الفعاليات وتصفيتها حسب التصنيف والمدينة والتاريخ.
 
 عرض تفاصيل كل فعالية أو مؤتمر.
 
@@ -46,11 +46,11 @@ It also supports user registration and login, ticket booking with seat selection
 
 حجز التذاكر وتحديد عدد المقاعد.
 
-حساب السعر الإجمالي للحجز شاملًا الضريبة.
+احتساب السعر الإجمالي للحجز شاملًا الضريبة.
 
 إنشاء رمز QR لتأكيد الحجز.
 
-عرض وإدارة حجوزات المستخدم من خلال صفحة حجوزاتي.
+استعراض حجوزات المستخدم من خلال صفحة حجوزاتي.
 
 واجهة عربية تدعم اتجاه الكتابة من اليمين إلى اليسار (RTL).
 
@@ -68,14 +68,15 @@ User registration and login.
 
 Book tickets and select the number of seats.
 
-Automatic total price calculation, including tax.
+Calculate the total booking price, including tax.
 
 Generate QR codes for booking confirmation.
 
-View and manage personal bookings.
+View personal bookings.
 
-Arabic interface with RTL support.
+Arabic interface with RTL support
 
+-----
 ## 🛠️ Technologies Used | التقنيات المستخدمة
 
 | Technology | Purpose |
