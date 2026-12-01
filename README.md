@@ -10,7 +10,8 @@
 
 Mahfel is an event and conference platform that brings events together in one place, allowing users to explore upcoming events, search and filter listings, view event details, and book tickets through a user-friendly Arabic interface with RTL support.
 
-## يط
+## 📌 About the Project | عن المشروع
+
 
 تم تطوير محفل بهدف تسهيل الوصول إلى الفعاليات والمؤتمرات وتوفير تجربة إلكترونية منظمة تبدأ من استكشاف الفعاليات والتعرّف على تفاصيلها، وصولًا إلى حجز التذاكر وإتمام عملية الحجز.
 
